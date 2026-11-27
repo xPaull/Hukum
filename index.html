@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Website Hukum Statis</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    width:100%;
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1400&q=80');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.hero a{
+    display:inline-block;
+    padding:15px 35px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.hero a:hover{
+    background:white;
+    color:#0f172a;
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+    background:#0f172a;
+    padding:18px;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* ===== CONTAINER ===== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:80px 0;
+}
+
+/* ===== TITLE ===== */
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:40px;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#666;
+}
+
+/* ===== GRID ===== */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+/* ===== CARD ===== */
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    margin-bottom:15px;
+    color:#0f172a;
+    font-size:24px;
+}
+
+.card-content p{
+    margin-bottom:20px;
+    color:#555;
+    line-height:1.8;
+}
+
+.card-content ul{
+    margin-left:20px;
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+/* ===== BUTTON ===== */
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#0f172a;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#38bdf8;
+}
+
+/* ===== SECTION ===== */
+
+.section{
+    margin-top:70px;
+}
+
+/* ===== TABLE ===== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#0f172a;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+    background:white;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:50px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+
+<header>
+
+    <div class="hero">
+
+        <h1>Kantor Advokat & Konsultan Hukum Muhammad</h1>
+
+        <p>
+            Website Statis Profil Hukum Modern dan Profesional
+        </p>
+
+        <a href="#profil">
+            Lihat Profil
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ===== NAVBAR ===== -->
+
+<nav>
+
+    <ul>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#advokat">Advokat</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#jadwal">Jadwal</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+</nav>
+
+<!-- ===== CONTAINER ===== -->
+
+<div class="container">
+
+    <!-- ===== PROFIL ===== -->
+
+    <section id="profil">
+
+        <div class="title">
+
+            <h2>Profil Kantor Hukum</h2>
+
+            <p>
+                Memberikan layanan hukum profesional dan terpercaya
+            </p>
+
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=1000&q=80"
+                alt="Kantor Hukum">
+
+                <div class="card-content">
+
+                    <h3>Tentang Kami</h3>
+
+                    <p>
+                        Kantor Advokat & Partners bergerak
+                        dalam bidang hukum pidana, perdata,
+                        bisnis, dan konsultasi hukum.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Selengkapnya
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80"
+                alt="Layanan">
+
+                <div class="card-content">
+
+                    <h3>Layanan Kami</h3>
+
+                    <ul>
+                        <li>Konsultasi Hukum</li>
+                        <li>Pendampingan Perkara</li>
+                        <li>Mediasi Sengketa</li>
+                        <li>Pembuatan Kontrak</li>
+                    </ul>
+
+                    <a href="#" class="btn">
+                        Detail Layanan
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== ADVOKAT ===== -->
+
+    <section class="section" id="advokat">
+
+        <div class="title">
+
+            <h2>Biodata Advokat</h2>
+
+            <p>
+                Profil advokat profesional dan berpengalaman
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80"
+            alt="Advokat">
+
+            <div class="card-content">
+
+                <h3>ILMU HUKUM , S.H., M.H.</h3>
+
+                <p>
+                    Advokat dan Konsultan Hukum dengan pengalaman
+                    dalam penanganan perkara pidana, perdata,
+                    dan hukum bisnis.
+                </p>
+
+                <ul>
+                    <li>S1 Ilmu Hukum</li>
+                    <li>S2 Hukum Bisnis</li>
+                    <li>Anggota PERADI</li>
+                    <li>Pengalaman lebih dari 10 tahun</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== ARTIKEL ===== -->
+
+    <section class="section" id="artikel">
+
+        <div class="title">
+
+            <h2>Artikel Hukum</h2>
+
+            <p>
+                Informasi dan edukasi hukum untuk masyarakat
+            </p>
+
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <div class="card-content">
+
+                    <h3>Pentingnya Kesadaran Hukum</h3>
+
+                    <p>
+                        Kesadaran hukum membantu masyarakat
+                        memahami hak dan kewajiban.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="card-content">
+
+                    <h3>Penyelesaian Sengketa</h3>
+
+                    <p>
+                        Sengketa dapat diselesaikan melalui
+                        litigasi maupun mediasi.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="card-content">
+
+                    <h3>Perlindungan Konsumen</h3>
+
+                    <p>
+                        Konsumen memiliki hak mendapatkan
+                        perlindungan hukum.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== JADWAL ===== -->
+
+    <section class="section" id="jadwal">
+
+        <div class="title">
+
+            <h2>Jadwal Layanan</h2>
+
+            <p>
+                Jadwal operasional kantor hukum
+            </p>
+
+        </div>
+
+        <table>
+
+            <tr>
+                <th>Hari</th>
+                <th>Jam Operasional</th>
+            </tr>
+
+            <tr>
+                <td>Senin</td>
+                <td>08:00 - 16:00</td>
+            </tr>
+
+            <tr>
+                <td>Selasa</td>
+                <td>08:00 - 16:00</td>
+            </tr>
+
+            <tr>
+                <td>Rabu</td>
+                <td>08:00 - 16:00</td>
+            </tr>
+
+            <tr>
+                <td>Kamis</td>
+                <td>08:00 - 16:00</td>
+            </tr>
+
+            <tr>
+                <td>Jumat</td>
+                <td>08:00 - 15:00</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- ===== KONTAK ===== -->
+
+    <section class="section" id="kontak">
+
+        <div class="title">
+
+            <h2>Kontak Kami</h2>
+
+            <p>
+                Hubungi kami untuk konsultasi hukum
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-content">
+
+                <h3>Informasi Kontak</h3>
+
+                <p>📍 Jl. Hukum No. 10 Pekanbaru</p>
+                <p>📞 0812-3456-7890</p>
+                <p>✉️ info@kantorhukum.com</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+
+<footer>
+
+    <p>
+        © 2026 Kantor Advokat & Konsultan Hukum
+    </p>
+
+</footer>
+
+</body>
+</html>
